@@ -1,2 +1,3 @@
-This is my FIRST hand typed project. I've been wanting to learn more about Python for quite a while, but I could never catch my footing. 
-I'm hoping that this is the start of a long journey into tech, computer engineering, and just being smarter.
+This repository contains many small projects that I created in PyCharm, all by hand.
+The main purpose of these small projects is to learn the basics of Python, Git, and code in general. 
+A lot of them will be rough, and rather pointless, but the purpose is to learn.
